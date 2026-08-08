@@ -14,4 +14,3 @@ Though this is a personal repo, feel free to fork, or open an issue to recommend
 ## License
 
 This project is under the [MIT License](LICENSE)
-
