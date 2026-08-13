@@ -1,4 +1,4 @@
-# Problem: Plus
+# Problem: Plus One
 # Difficulty: Easy
 # Link: https://leetcode.com/problems/plus-one/description/
 # Time: O(n) | Space: O(1)
