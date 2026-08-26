@@ -3,8 +3,8 @@
 # Link: https://leetcode.com/problems/minimum-depth-of-binary-tree/description/
 # Time: O(n) | Space: O(n)
 # Approach: 
-# Recursively return the maximum height of the left and right subtrees plus one.
-
+# If the node does not have both children, return the height of the existing subtree plus one. 
+# Otherwise, return one plus the minimum height of the left and right subtrees.
 
 # Definition for a binary tree node.
 # class TreeNode:
